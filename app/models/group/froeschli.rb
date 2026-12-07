@@ -17,7 +17,7 @@ class Group::Froeschli < Group
   end
 
   class Teilnehmer < ::Role
-    self.permissions = [:group_read]
+    self.permissions = [:group_read_contact_data]
 
     self.visible_from_above = false
   end
