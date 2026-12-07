@@ -22,7 +22,7 @@ class Group::TenSing < Group
   end
 
   class Mitglied < ::Role
-    self.permissions = [:group_read]
+    self.permissions = [:group_read_contact_data]
   end
 
   class Arrangeur < ::Role
@@ -74,7 +74,7 @@ class Group::TenSing < Group
   end
 
   class Chorsaenger < ::Role
-    self.permissions = [:group_read]
+    self.permissions = [:group_read_contact_data]
   end
 
   class VideoLeiter < ::Role
@@ -86,7 +86,7 @@ class Group::TenSing < Group
   end
 
   class Stagedesigner < ::Role
-    self.permissions = [:group_read]
+    self.permissions = [:group_read_contact_data]
   end
 
   class DJ < ::Role
@@ -106,7 +106,7 @@ class Group::TenSing < Group
   end
 
   class Bandmitglied < ::Role
-    self.permissions = [:group_read]
+    self.permissions = [:group_read_contact_data]
   end
 
   class TanzLeiter < ::Role
@@ -114,7 +114,7 @@ class Group::TenSing < Group
   end
 
   class Taenzer < ::Role
-    self.permissions = [:group_read]
+    self.permissions = [:group_read_contact_data]
   end
 
   class TechnikLeiter < ::Role
@@ -122,7 +122,7 @@ class Group::TenSing < Group
   end
 
   class Techniker < ::Role
-    self.permissions = [:group_read]
+    self.permissions = [:group_read_contact_data]
   end
 
   class TheaterLeiter < ::Role
@@ -130,7 +130,7 @@ class Group::TenSing < Group
   end
 
   class Schauspieler < ::Role
-    self.permissions = [:group_read]
+    self.permissions = [:group_read_contact_data]
   end
 
   roles Hauptleiter,
