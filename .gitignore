@@ -28,3 +28,4 @@ db/schema.rb
 db/schema.rb.diff
 
 coverage
+.ruby-version
