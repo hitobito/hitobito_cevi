@@ -3,6 +3,7 @@
 ## unreleased
 
 * Anlässe und Kurse benötigen neu eine Kontaktperson mit gültiger E-Mail-Adresse (für Reply-to in E-Mails) (hitobito/hitobito#2881)
+* Lesezugriff auf Gruppen zeigt neu nur noch Kontaktdaten anderer Personen in der Gruppe (hitobito/hitobito_cevi#131)
 
 ## Version 1.28
 

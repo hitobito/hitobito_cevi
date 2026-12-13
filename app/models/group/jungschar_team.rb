@@ -11,7 +11,7 @@ class Group::JungscharTeam < Group
   end
 
   class Mitarbeiter < ::Role
-    self.permissions = [:group_read]
+    self.permissions = [:group_read_contact_data]
   end
 
   class Abteilungsleiter < Group::Jungschar::Abteilungsleiter; end
@@ -23,43 +23,43 @@ class Group::JungscharTeam < Group
   class Adressverwalter < Group::Jungschar::Adressverwalter; end
 
   class Aktuar < Group::Jungschar::Aktuar
-    self.permissions = [:group_read]
+    self.permissions = [:group_read_contact_data]
   end
 
   class Busverwalter < Group::Jungschar::Busverwalter; end
 
   class FreierMitarbeiter < Group::Jungschar::FreierMitarbeiter
-    self.permissions = [:group_read]
+    self.permissions = [:group_read_contact_data]
   end
 
   class Hausverantwortlicher < Group::Jungschar::Hausverantwortlicher; end
 
   class Input < Group::Jungschar::Input
-    self.permissions = [:group_read]
+    self.permissions = [:group_read_contact_data]
   end
 
   class Laedeliverantwortlicher < Group::Jungschar::Laedeliverantwortlicher; end
 
   class Redaktor < Group::Jungschar::Redaktor
-    self.permissions = [:group_read]
+    self.permissions = [:group_read_contact_data]
   end
 
   class Regionaltreffenvertreter < Group::Jungschar::Regionaltreffenvertreter
-    self.permissions = [:group_read]
+    self.permissions = [:group_read_contact_data]
   end
 
   class Webmaster < Group::Jungschar::Webmaster
-    self.permissions = [:group_read]
+    self.permissions = [:group_read_contact_data]
   end
 
   class Werbung < Group::Jungschar::Werbung
-    self.permissions = [:group_read]
+    self.permissions = [:group_read_contact_data]
   end
 
   class Materialverantwortlicher < Group::Jungschar::Materialverantwortlicher; end
 
   class KontaktRegionalzeitschrift < Group::Jungschar::KontaktRegionalzeitschrift
-    self.permissions = [:group_read]
+    self.permissions = [:group_read_contact_data]
   end
 
   class VerantwortlicherPSA < Group::Jungschar::VerantwortlicherPSA; end
