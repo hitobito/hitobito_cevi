@@ -16,7 +16,7 @@
       %tr{hidden: true, data: { 'nested-form-target': 'target' }}
     .controls
       %p
-        = link_to 'Eintrag hinzufügen', 'javascript:void(0)', class: 'text', data: { action: 'nested-form#add' }
+        = link_to 'Eintrag hinzufügen', '#', class: 'text', data: { action: 'nested-form#add' }
       %template{data: { 'nested-form-target': 'template' }}
         = f.fields_for :current_member_counts, MemberCount.new, child_index: 'NEW_CURRENT_MEMBER_COUNTS_RECORD', include_id: false do |mcf|
           = render 'member_counts/fields', f: mcf
